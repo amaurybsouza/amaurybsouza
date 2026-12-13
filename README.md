@@ -1,5 +1,3 @@
-## Hi, welcome!! :)
-
 ![image](https://github.com/amaurybsouza/amaurybsouza/blob/master/pix05.png)
 <a href="https://amaurybsouza.github.io/cloud-security/"><img src="https://img.shields.io/badge/Web-000000?style=for-the-badge&logo=about.me&logoColor=white" /><a/><a 
 href="https://www.linkedin.com/in/amaurybsouza/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /><a/><a           href="https://amaurybsouza.medium.com/"><img src="https://img.shields.io/badge/medium-%2312100E.svg?&style=for-the-badge&logo=medium&logoColor=white" /><a/><a
