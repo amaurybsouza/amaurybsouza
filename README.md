@@ -35,4 +35,4 @@ Sharing knowledge, technical insights, and practical experiences in Cloud Securi
 - **[Road to AWS Community Day Bolivia 2026 — Día 4](https://amaurybsouza.medium.com/road-to-community-day-bolivia-2026-d%C3%ADa-4-88421792d7f1)**  
   Highlighting community knowledge sharing around Terraform, cloud security, and secure Infrastructure as Code practices.
 
-📚 [Explore All My Articles on Medium](https://amaurybsouza.medium.com/)
+📚 [Explore all my articles on Medium](https://amaurybsouza.medium.com/)
