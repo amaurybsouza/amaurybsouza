@@ -24,7 +24,15 @@ I'm a Cloud Security Specialist, technical leader, MBA professor, and internatio
 
 ---
 ### 📝Technical Writing
+Sharing knowledge, technical insights, and practical experiences in Cloud Security, DevSecOps, AWS, and Infrastructure as Code.
 
-I write about Cloud Security, AWS, DevSecOps, Terraform, AI Agents, and security automation.
+- **[Trivy + Terraform: Detectando Misconfigurations antes do Deploy](https://amaurybsouza.medium.com/trivy-terraform-detectando-misconfigurations-antes-do-deploy-fe05ba72ee37)**  
+  Exploring Infrastructure as Code security by identifying Terraform misconfigurations with Trivy before deployment.
+- **[Como se Tornar um AWS Community Builder em 2026](https://amaurybsouza.medium.com/como-se-tornar-um-aws-community-builder-em-2026-bb8d00337697)**  
+  Sharing insights about the AWS Community Builders program and opportunities for technical growth and community engagement.
+- **[Pensando em Começar com Terraform? Aqui Eu Mostro o Caminho das Pedras](https://amaurybsouza.medium.com/pensando-em-come%C3%A7ar-com-terraform-aqui-eu-mostro-o-caminho-das-pedras-aa7270cf43b3)**  
+  Introducing Terraform fundamentals, Infrastructure as Code concepts, and practical approaches to cloud automation.
+- **[Road to AWS Community Day Bolivia 2026 — Día 4](https://amaurybsouza.medium.com/road-to-community-day-bolivia-2026-d%C3%ADa-4-88421792d7f1)**  
+  Highlighting community knowledge sharing around Terraform, cloud security, and secure Infrastructure as Code practices.
 
-[Read my articles on Medium](https://amaurybsouza.medium.com/)
+📚 [Explore All My Articles on Medium](https://amaurybsouza.medium.com/)
