@@ -19,9 +19,8 @@ I'm a Cloud Security Specialist, technical leader, MBA professor, and internatio
   *Securing AWS with Terraform and Vault* — Implementing secure infrastructure, secrets management, and automated security controls.
 - 🇧🇷 **DevOpsDays Rio 2026 — Rio de Janeiro, Brazil**  
   *Security Without Friction* — Scaling DevSecOps through automated security guardrails and developer-friendly workflows.
-- 🇧🇴 **Road to AWS Community Day Bolivia 2026 — Virtual, Bolivia**
-  *Terraform at Scale: Security Without Friction* — Discussing how to scale Terraform adoption while maintaining security, governance, and automation without introducing unnecessary friction.
-
+- 🇧🇴 **Road to AWS Community Day Bolivia 2026 — Virtual, Bolivia**  
+  *Terraform at Scale: Security Without Friction* — Scaling Terraform securely through automated guardrails, governance, and Infrastructure as Code best practices.
 [View my presentations](https://speakerdeck.com/amaurybsouza)
 
 ---
