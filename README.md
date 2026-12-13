@@ -8,9 +8,9 @@ href="mailto:amaurybsouza@gmail.com"><img src="https://img.shields.io/badge/Gmai
 href="https://speakerdeck.com/amaurybsouza"><img src="https://img.shields.io/badge/Speaker_Deck-009287?style=for-the-badge&logo=speakerdeck&logoColor=white" /><a/><a
 href="https://www.linkedin.com/company/hashicorp-user-group-campinas/" target="_blank"><img src="https://img.shields.io/badge/Meetup-ED1C40?style=for-the-badge&logo=meetup&logoColor=white" /><a/><a                                                                                                                                   href="https://sessionize.com/amaurybsouza/"><img src="https://img.shields.io/badge/Sessionize-1AB394?style=for-the-badge&logo=calendar&logoColor=white" /><a/>
 
-Amaury is an active security engineer specialist & technical speaker, presenting at events such as HashiTalks, HashiConf, AWS Summits, DevOps Days, SREday, and security conferences across different regions. His talks focus on secure practices, policy as code, and building automated guardrails for modern cloud platforms. You can check my [speaker profile](https://speakerdeck.com/amaurybsouza).
+### 👋About Me
 
-Beyond his professional work, Amaury is passionate about sharing knowledge and developing the next generation of technology professionals. He works as a Professor at [FIAP](https://www.fiap.com.br/mba/), teaching MBA courses focused on technology, and as a Technical Instructor, creating hands-on learning experiences in AIOps career.
+I'm a Cloud Security Specialist, technical leader, MBA professor, and international speaker with 12+ years of experience in technology. My work focuses on building secure, scalable, and automated cloud environments, bridging Cloud Security, DevSecOps, Infrastructure as Code, and Artificial Intelligence. I'm particularly interested in the intersection of security and Agentic AI, exploring how AI agents, harnesses, skills, and security guardrails can improve engineering productivity and strengthen security operations.
 
 ---
 ### 🔗Featured GitHub Projects
