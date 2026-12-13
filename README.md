@@ -1,7 +1,5 @@
 ## Hi, welcome!! :)
 
-**Cloud Security Engineer | AI Security | DevSecOps | Technical Educator**
-
 ![image](https://github.com/amaurybsouza/amaurybsouza/blob/master/pix05.png)
 <a href="https://amaurybsouza.github.io/cloud-security/"><img src="https://img.shields.io/badge/Web-000000?style=for-the-badge&logo=about.me&logoColor=white" /><a/><a 
 href="https://www.linkedin.com/in/amaurybsouza/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /><a/><a           href="https://amaurybsouza.medium.com/"><img src="https://img.shields.io/badge/medium-%2312100E.svg?&style=for-the-badge&logo=medium&logoColor=white" /><a/><a
@@ -15,9 +13,14 @@ I'm a Cloud Security Specialist, technical leader, MBA professor, and internatio
 
 ---
 ### 🎤Selected Talks
-- AWS Community Day Salvador 2026 — AI-Assisted Cloud Security on AWS
-- IBM TechXchange 2026 — Securing AWS with Terraform and Vault
-- DevOps Days Rio 2026 — Security Without Friction
+- 🇧🇷 **AWS Community Day Salvador 2026 — Salvador, Brazil**  
+  *AI-Assisted Cloud Security on AWS* — Leveraging AI to enhance AWS security analysis, automation, and risk management.
+- 🇺🇸 **IBM TechXchange 2026 — Atlanta, USA**  
+  *Securing AWS with Terraform and Vault* — Implementing secure infrastructure, secrets management, and automated security controls.
+- 🇧🇷 **DevOpsDays Rio 2026 — Rio de Janeiro, Brazil**  
+  *Security Without Friction* — Scaling DevSecOps through automated security guardrails and developer-friendly workflows.
+
+📚 [Explore My Talks & Presentations](https://speakerdeck.com/amaurybsouza)
 
 [View my presentations](https://speakerdeck.com/amaurybsouza)
 
