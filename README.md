@@ -20,3 +20,13 @@ Here are some of my main GitHub projects focused on Cloud Security, DevSecOps, T
 - [aws-security-hack-in-rio-fiap](https://github.com/amaurybsouza/aws-security-hack-in-rio-fiap); (Hack in Rio 2026 Meetup).
 - [learn-terraform-associate-exam](https://github.com/Terraform-Tutorials/learn-terraform-associate-exam); (practice Terraform exam questions).
 - [devops-cheatsheet](https://github.com/amaurybsouza/devops-cheatsheet); (helps you with the most commonly and used commands).
+
+---
+### 🏆Community & Recognition
+
+- IBM Champion 2026
+- AWS Community Builder
+- HashiCorp Ambassador
+- HashiCorp User Group Organizer
+- FIAP MBA Professor
+- International Technical Speaker
