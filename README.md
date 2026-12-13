@@ -10,3 +10,12 @@ href="https://www.linkedin.com/company/hashicorp-user-group-campinas/" target="_
 
 ### 👋About Me
 I'm a Cloud Security Specialist, technical leader, MBA professor, and international speaker with 12+ years of experience in technology. My work focuses on building secure, scalable, and automated cloud environments, bridging Cloud Security, DevSecOps, Infrastructure as Code, and Artificial Intelligence. I'm particularly interested in the intersection of security and Agentic AI, exploring how AI agents, harnesses, skills, and security guardrails can improve engineering productivity and strengthen security operations.
+
+---
+## 🎤Selected Talks
+
+- AWS Community Day Salvador 2026 — AI-Assisted Cloud Security on AWS
+- IBM TechXchange 2026 — Securing AWS with Terraform and Vault
+- DevOps Days Rio 2026 — Security Without Friction
+
+[View my presentations](https://speakerdeck.com/amaurybsouza)
