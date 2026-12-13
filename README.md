@@ -13,15 +13,6 @@ href="https://www.linkedin.com/company/hashicorp-user-group-campinas/" target="_
 I'm a Cloud Security Specialist, technical leader, MBA professor, and international speaker with 12+ years of experience in technology. My work focuses on building secure, scalable, and automated cloud environments, bridging Cloud Security, DevSecOps, Infrastructure as Code, and Artificial Intelligence. I'm particularly interested in the intersection of security and Agentic AI, exploring how AI agents, harnesses, skills, and security guardrails can improve engineering productivity and strengthen security operations.
 
 ---
-### 🔗Featured GitHub Projects
-Here are some of my main GitHub projects focused on Cloud Security, DevSecOps, Terraform, and automation.
-- [aws-security-incident-response-lab](https://github.com/amaurybsouza/aws-security-incident-response-lab); (how to manage security incidents in AWS environments).
-- [aws-organizations-security-lab](https://github.com/amaurybsouza/aws-organizations-security-lab); (A practical lab for AWS Organizations, OUs, and SCPs).
-- [aws-security-hack-in-rio-fiap](https://github.com/amaurybsouza/aws-security-hack-in-rio-fiap); (Hack in Rio 2026 Meetup).
-- [learn-terraform-associate-exam](https://github.com/Terraform-Tutorials/learn-terraform-associate-exam); (practice Terraform exam questions).
-- [devops-cheatsheet](https://github.com/amaurybsouza/devops-cheatsheet); (helps you with the most commonly and used commands).
-
----
 ### 🏆Community & Recognition
 
 - IBM Champion 2026
