@@ -1,5 +1,4 @@
 ![image](https://github.com/amaurybsouza/amaurybsouza/blob/master/pix05.png)
-<p align="left">
   <a href="https://amaurybsouza.github.io/cloud-security/" target="_blank">
     <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" />
   </a>
@@ -21,7 +20,6 @@
   <a href="https://sessionize.com/amaurybsouza/" target="_blank">
     <img src="https://img.shields.io/badge/Sessionize-1AB394?style=for-the-badge&logo=sessionize&logoColor=white" alt="Sessionize" />
   </a>
-</p>
 
 ### 👋About Me
 I'm a Cloud Security Specialist, technical leader, MBA professor, and international speaker with 12+ years of experience in technology. My work focuses on building secure, scalable, and automated cloud environments, bridging Cloud Security, DevSecOps, Infrastructure as Code, and Artificial Intelligence. I'm particularly interested in the intersection of security and Agentic AI, exploring how AI agents, harnesses, skills, and security guardrails can improve engineering productivity and strengthen security operations.
