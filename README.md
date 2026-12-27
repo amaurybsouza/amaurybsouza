@@ -12,9 +12,6 @@
   <a href="https://amauryborgessouza.substack.com/" target="_blank">
     <img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack" />
   </a>
-  <a href="mailto:amaurybsouza@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
   <a href="https://speakerdeck.com/amaurybsouza" target="_blank">
     <img src="https://img.shields.io/badge/Speaker_Deck-009287?style=for-the-badge&logo=speakerdeck&logoColor=white" alt="Speaker Deck" />
   </a>
